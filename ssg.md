@@ -57,6 +57,20 @@ To view the history of changes from 2020 through 2022, see the [What’s new](ht
 
 #### 2026
 
+##### July-December 2026
+
+* **[email](#email-noun)**: Added glossary entry. Use "email address" for an address and "email message" for a message.
+* **[media](#media-noun)**: Updated the description.
+* **[username](#username-noun)**: Changed to one word. "User name" is no longer correct.
+
+* **[Commands in code blocks](#commands-in-code-blocks)**: Added a [Shell prompts in code blocks](#shell-prompts-in-code-blocks) section. Do not use a prompt character, such as `$` or `#`, in a code block that holds a runnable command. The copy button copies the prompt, so the command fails when a reader pastes it.
+* **[Commands requiring root privileges](#commands-requiring-root-privileges)**: State the privilege requirement in the step text, the introductory text, or the prerequisites. Do not use a `#` prompt to show it.
+* **[Admonitions](#admonitions)**: Do not start a module or an assembly with an admonition. The short description comes first.
+* **[Titles and headings](#titles-and-headings)**: Use an imperative verb for a job or an assembly if any child topic is a procedure. This rule holds even when the job also contains concepts or references.
+* **[Short descriptions](#short-descriptions)**: Do not use links in a short description.
+* **[Where links are allowed](#where-links-are-allowed)**: Added a section. Avoid inline links in concept topics. Procedure topics can use them.
+* **[External links](#external-links)**: Use an external link only when a reader needs it to deploy, configure, or integrate a product.
+
 ##### January-June 2026
 
 With this update, the SSG is automatically generated in [Markdown](#markdown-version) format in addition to being available as a PDF and in HTML. This change optimizes the SSG for AI consumption and machine reading.
