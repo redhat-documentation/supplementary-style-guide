@@ -43,13 +43,13 @@ To view the history of changes from 2020 through 2022, see the link:https://gith
 
 .Style guidance
 
-* *xref:admonitions[Admonitions]*: Do not start a module or an assembly with an admonition. The short description comes first.
 * *xref:commands-in-code-blocks[Commands in code blocks]*: Added a xref:shell-prompts-in-code-blocks[Shell prompts in code blocks] section. Do not use a prompt character, such as `$` or `#`, in a code block that holds a runnable command. The copy button copies the prompt, so the command fails when a reader pastes it.
 * *xref:commands-with-root-privileges[Commands requiring root privileges]*: State the privilege requirement in the step text, the introductory text, or the prerequisites. Do not use a `#` prompt to show it.
-* *xref:external-links[External links]*: Use an external link only when a reader needs it to deploy, configure, or integrate a product.
-* *xref:shortdesc[Short descriptions]*: Do not use links in a short description.
+* *xref:admonitions[Admonitions]*: Do not start a module or an assembly with an admonition. The short description comes first.
 * *xref:titles-and-headings[Titles and headings]*: Use an imperative verb for a job or an assembly if any child topic is a procedure. This rule holds even when the job also contains concepts or references.
+* *xref:shortdesc[Short descriptions]*: Do not use links in a short description.
 * *xref:where-links-are-allowed[Where links are allowed]*: Added a section. Avoid inline links in concept topics. Procedure topics can use them.
+* *xref:external-links[External links]*: Use an external link only when a reader needs it to deploy, configure, or integrate a product.
 
 [[january-june-2026]]
 === January-June 2026
