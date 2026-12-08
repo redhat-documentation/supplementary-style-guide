@@ -38,7 +38,7 @@ To view the history of changes from 2020 through 2022, see the link:https://gith
 .Glossary entries
 
 * *xref:email[email]*: Added glossary entry. Use "email address" for an address and "email message" for a message.
-* *xref:media[media]*: Updated the description
+* *xref:media[media]*: Updated the description.
 * *xref:username[username]*: Changed to one word. "User name" is no longer correct.
 
 .Style guidance
